@@ -1,0 +1,5 @@
+# Internal files that must never be served from www.seenn.ai.
+# tools/ holds build sources and internal docs (the built outputs it produces,
+# js/voice-demo.js, api/*.mjs and css/tailwind.css, live outside it and still deploy).
+.claude/
+tools/
