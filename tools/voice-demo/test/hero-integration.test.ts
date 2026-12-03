@@ -196,6 +196,12 @@ describe('card copy — an invitation, not a test surface', () => {
     expect(s.sessionMeta).toMatch(/2 min/i);
   });
 
+  it('every start button says plainly that the visitor will talk to an AI', () => {
+    expect(stringsFor('en').startButton).toMatch(/\bAI\b/);
+    expect(stringsFor('he').startButton).toMatch(/\bAI\b/);
+    expect(stringsFor('ar').startButton).toContain('الذكاء الاصطناعي');
+  });
+
   it('carries no staging, diagnostic or implementation wording in any locale', () => {
     const banned = [
       /staging/i, /simulated/i, /mock/i, /debug/i, /diagnostic/i,

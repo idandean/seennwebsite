@@ -217,7 +217,7 @@ const en: Strings = {
 const he: Strings = {
   heroEyebrow: 'שירה — בשידור חי',
   durationBadge: '~2 דק׳',
-  startButton: 'דברו עם סוכן הגבייה החכם',
+  startButton: 'דברו עם סוכן גבייה AI',
   sessionMeta: '~2 דק׳  ·  נדרש מיקרופון',
 
   unavailableTitle: 'הדמו הקולי אינו זמין כרגע',
@@ -300,7 +300,7 @@ const he: Strings = {
 const ar: Strings = {
   heroEyebrow: 'جيس — مباشر',
   durationBadge: '~٢ د',
-  startButton: 'تحدّث إلى وكيل التحصيل الذكي',
+  startButton: 'تحدّث إلى وكيل التحصيل بالذكاء الاصطناعي',
   sessionMeta: '~٢ د  ·  يلزم ميكروفون',
 
   unavailableTitle: 'العرض الصوتي غير متاح حاليًا',
