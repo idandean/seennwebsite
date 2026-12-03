@@ -415,6 +415,41 @@ body {
   border-radius: 12px;
 }
 .intg-l--rivhit { height: 34px; }
+.intg-group + .intg-group { margin-top: 2.5rem; }
+.intg-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin: 0 0 1.1rem;
+}
+.intg-pills {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  max-width: 880px;
+}
+.intg-pills a {
+  display: inline-block;
+  padding: 0.6rem 1.15rem;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #111827;
+  text-decoration: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.intg-pills a:hover,
+.intg-pills a:focus-visible { border-color: #111827; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); }
 .intg-more {
   text-align: center;
   color: #6b7280;

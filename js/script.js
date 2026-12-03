@@ -143,7 +143,7 @@ const translations = {
         howItWorksTitle: "How It Works",
         howItWorksSubtitle: "Four steps. Lightning-fast setup. Zero learning curve.",
         step0Title: "Connect in Minutes",
-        step0Desc: "Connect Priority, SAP, Hashavshevet or iCount/Rivhit directly, or upload an Excel export from any ERP or invoicing system. Get a dedicated phone number or use your own, with WhatsApp Business integration. No complex setup required.",
+        step0Desc: "Upload an Excel export from QuickBooks, Xero, NetSuite, Sage or any other system and Jess can start the same day. SAP Business One connects directly, as do Priority, Hashavshevet and iCount/Rivhit in Israel; other systems are connected on request. Get a dedicated phone number or use your own, with WhatsApp Business integration. No complex setup required.",
         step1Title: "Set Your Payment Rules",
         step1Desc: "Define your payment terms, grace periods, and escalation policies. Clean and organize your client data directly in Seenn \u2014 easier and faster than your ERP. All your work is saved.",
         step2Title: "Jess Reaches Out Across 3 Channels",
@@ -190,7 +190,9 @@ const translations = {
         intgSubtitle: "Seenn plugs straight into the tools you already run \u2014 no rip-and-replace, no manual exports.",
         intgHashavshevet: "Hashavshevet",
         intgRivhit: "Rivhit",
-        intgMore: "Also connects to Oracle, Microsoft Dynamics, QuickBooks, Xero and more on request, or upload an Excel file from any system. Custom integrations and API for enterprise.",
+        intgMore: "SAP Business One is a ready-made integration, as are Priority, Hashavshevet and iCount/Rivhit in Israel. Any other system works from an Excel export, and enterprise teams can get a custom integration or API.",
+        intgReadyLabel: "Ready-made integration",
+        intgOnRequestLabel: "Connected on request \u00B7 start the same day from an Excel export",
         intgLink: "See all integrations \u2192",
         metaPartner: "Approved Meta Tech Provider",
         dataPrivacy: "No Data Shared with Third Parties",
@@ -241,9 +243,9 @@ const translations = {
         company: "Company *",
         phoneNumber: "Phone Number",
         accountingSystem: "Accounting system / ERP",
-        accountingSystemPlaceholder: "e.g. Priority, SAP, Oracle, QuickBooks, or Excel",
+        accountingSystemPlaceholder: "e.g. QuickBooks, Xero, NetSuite, SAP, or Excel",
         preferredDateTime: "Preferred Date & Time",
-        dateTimePlaceholder: "e.g., Tuesday, 2pm EST",
+        dateTimePlaceholder: "e.g., Tuesday, 2pm (your time)",
         additionalNotes: "Additional Notes",
         requestDemo: "Request Demo",
         sending: "Sending...",
@@ -1060,6 +1062,22 @@ window.SeennLeadSource = (function (window) {
         return host ? 'From ' + host : 'Tagged link, source not named';
     }
 
+    // The visitor's own time zone and their clock when they sent the form, so
+    // an overseas lead (7-10 hours from Israel) is called back in their hours.
+    // "Preferred Date & Time" is typed free-form and rarely names a zone.
+    function visitorTime(now) {
+        try {
+            var zone = new window.Intl.DateTimeFormat().resolvedOptions().timeZone;
+            if (!zone) return '(unknown)';
+            var clock = new window.Intl.DateTimeFormat('en-GB', {
+                timeZone: zone, weekday: 'short', hour: '2-digit', minute: '2-digit',
+            }).format(new Date(now));
+            return zone + ' (' + clock + ' there when sent)';
+        } catch (e) {
+            return '(unknown)';
+        }
+    }
+
     // Field name -> value, as they should read in the lead email.
     function fields() {
         var visit = state.visit;
@@ -1073,6 +1091,7 @@ window.SeennLeadSource = (function (window) {
             'Landing page': visit ? visit.landing + ' (' + when(visit.at) + ')' : '(not recorded)',
             'Referring site': (visit && visit.referrer) || '(none)',
             'Form page': (window.location && window.location.pathname) || '',
+            'Visitor time zone': visitorTime(Date.now()),
         };
     }
 

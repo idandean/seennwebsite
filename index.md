@@ -44,14 +44,14 @@ More: [WhatsApp payment reminders](https://www.seenn.ai/whatsapp-reminders.html)
 
 ## Connect to your existing finance stack in days, not months
 
-- **Ready-made integrations:** Priority, SAP, Hashavshevet and iCount/Rivhit.
-- **Integrations on request:** Oracle, Microsoft Dynamics, QuickBooks, Xero and more.
+- **Ready-made integrations:** SAP Business One, plus Priority, Hashavshevet and iCount/Rivhit in Israel.
+- **Integrations on request:** QuickBooks, Xero, Oracle NetSuite, Sage Intacct, Microsoft Dynamics 365 and more. Until the connection is live, upload an Excel export and Jess starts the same day.
 - **Excel upload:** from any accounting or ERP system.
 - **Custom integrations and API** for enterprise teams.
 
 With a direct integration, Jess pulls and sends the documents herself: "resend the invoice" gets the invoice, "I already paid" gets the receipt or account statement, and "what do I owe?" gets an up-to-date ledger card.
 
-More: [Accounting and ERP integrations](https://www.seenn.ai/integrations.html) · [Developer and API resources](https://www.seenn.ai/developers.html)
+More: [Accounting and ERP integrations](https://www.seenn.ai/integrations.html) · [QuickBooks](https://www.seenn.ai/quickbooks-collections.html) · [Xero](https://www.seenn.ai/xero-collections.html) · [NetSuite](https://www.seenn.ai/netsuite-collections.html) · [Sage Intacct](https://www.seenn.ai/sage-intacct-collections.html) · [Dynamics 365](https://www.seenn.ai/dynamics-365-collections.html) · [SAP](https://www.seenn.ai/sap-collections.html) · [Developer and API resources](https://www.seenn.ai/developers.html)
 
 ## Meet Jess: your AI AR agent
 
@@ -65,7 +65,7 @@ More than reminders: Jess calls and messages, sends payment links, handles dispu
 
 ## How it works
 
-1. **Connect in minutes.** Connect Priority, SAP, Hashavshevet or iCount/Rivhit directly, or upload an Excel export from any ERP or invoicing system. Get a dedicated phone number or use your own, with WhatsApp Business integration.
+1. **Connect in minutes.** Upload an Excel export from QuickBooks, Xero, NetSuite, Sage or any other system and Jess can start the same day. SAP Business One connects directly, as do Priority, Hashavshevet and iCount/Rivhit in Israel; other systems are connected on request. Get a dedicated phone number or use your own, with WhatsApp Business integration.
 2. **Set your payment rules.** Define your payment terms, grace periods and escalation policies. Clean and organise your client data directly in Seenn.
 3. **Jess reaches out across 3 channels.** When invoices go overdue, Jess contacts your clients by phone, WhatsApp and email, persistently but professionally.
 4. **Get paid faster.** No more uncomfortable payment conversations. Focus on growing your business while Seenn handles your receivables.
@@ -104,7 +104,7 @@ Seenn is an AI-powered accounts receivable platform that helps businesses get pa
 
 ### How long does it take to set up Seenn?
 
-Getting started with Seenn takes just minutes. Upload an Excel export from any ERP or accounting system and you're ready, or connect Priority, SAP, Hashavshevet or iCount/Rivhit directly in days. Oracle, Microsoft Dynamics, QuickBooks, Xero and other systems are connected on request, and enterprise teams can get a custom integration. You get a dedicated phone number, or use your own, with WhatsApp Business integration. Define your payment terms, grace periods, and escalation rules, and Jess begins working immediately.
+Getting started with Seenn takes just minutes. Upload an Excel export from QuickBooks, Xero, NetSuite, Sage or any other accounting system and you're ready. SAP Business One connects directly in days, as do Priority, Hashavshevet and iCount/Rivhit in Israel. QuickBooks, Xero, NetSuite, Microsoft Dynamics, Oracle and other systems are connected on request, and enterprise teams can get a custom integration. You get a dedicated phone number, or use your own, with WhatsApp Business integration. Define your payment terms, grace periods, and escalation rules, and Jess begins working immediately.
 
 ### How much does Seenn improve payment recovery?
 

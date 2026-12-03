@@ -60,6 +60,8 @@ describe('vercel.json: Markdown negotiation and agent 404s', () => {
     expect(config.redirects.map((r) => [r.source, r.destination])).toEqual([
       ['/index.html', '/'],
       ['/he/index.html', '/he/'],
+      ['/blog/index.html', '/blog/'],
+      ['/he/blog/index.html', '/he/blog/'],
       ['/:path*', 'https://www.seenn.ai/:path*'],
       ['/:path*', 'https://www.seenn.ai/:path*'],
     ]);

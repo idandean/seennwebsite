@@ -29,6 +29,17 @@ interface Visit {
   url: string;
   referrer?: string;
   cookie?: string;
+  /** The browser's IANA time zone; without one the fake window has no Intl. */
+  timeZone?: string;
+}
+
+/** An Intl whose default time zone is the visitor's, as a browser's would be. */
+function browserIntl(timeZone: string) {
+  return {
+    DateTimeFormat: function (locale?: string, options?: Intl.DateTimeFormatOptions) {
+      return new Intl.DateTimeFormat(locale, { timeZone, ...options });
+    },
+  };
 }
 
 function moduleSource(): string {
@@ -54,6 +65,7 @@ function pageLoad(visit: Visit, localStorage: Storage | (() => never)): LeadSour
     location: { href: url.href, pathname: url.pathname, search: url.search },
     document: { referrer: visit.referrer ?? '', cookie: visit.cookie ?? '' },
   };
+  if (visit.timeZone) host.Intl = browserIntl(visit.timeZone);
   if (typeof localStorage === 'function') {
     Object.defineProperty(host, 'localStorage', { get: localStorage });
   } else {
@@ -149,7 +161,16 @@ describe('lead source fields', () => {
       'Landing page': '(not recorded)',
       'Referring site': '(none)',
       'Form page': '/contact.html',
+      'Visitor time zone': '(unknown)',
     });
+  });
+
+  it("gives an overseas visitor's time zone and their clock, so the call-back lands in their hours", () => {
+    // 2026-11-13T10:00Z is a Friday: 05:00 in New York, 10:00 in London.
+    const ny = pageLoad({ url: 'https://www.seenn.ai/', timeZone: 'America/New_York' }, storage).fields();
+    expect(ny['Visitor time zone']).toBe('America/New_York (Fri 05:00 there when sent)');
+    const london = pageLoad({ url: 'https://www.seenn.ai/', timeZone: 'Europe/London' }, storage).fields();
+    expect(london['Visitor time zone']).toBe('Europe/London (Fri 10:00 there when sent)');
   });
 
   it('trusts the OpenAI Pixel cookie for an ad click it saw before this code did', () => {
