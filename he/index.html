@@ -89,6 +89,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://www.seenn.ai/#organization",
   "name": "Seenn",
   "url": "https://www.seenn.ai",
   "logo": "https://www.seenn.ai/images/seenn-logo.png",
@@ -348,6 +349,10 @@
 <div class="font-semibold">סוכן גבייה AI</div>
 <div class="text-xs text-gray-600 mt-1">טלפון, וואטסאפ ואימייל, עד שהחוב נסגר</div>
 </a>
+<a href="/he/order-intake-agent.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-semibold flex items-center gap-2">סוכן הזמנות AI · נועה <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#C9B555] text-black">חדש</span></div>
+<div class="text-xs text-gray-600 mt-1">הזמנות מטלפון, וואטסאפ ומייל ישר ל-ERP</div>
+</a>
 <a href="/he/integrations.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
 <div class="font-semibold">אינטגרציות</div>
 <div class="text-xs text-gray-600 mt-1">פריוריטי, SAP, חשבשבת ועוד</div>
@@ -425,6 +430,9 @@
 <a href="/he/ai-collection-agent.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
 <div class="font-medium">סוכן גבייה AI</div>
 </a>
+<a href="/he/order-intake-agent.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-medium">סוכן הזמנות AI · נועה <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#C9B555] text-black">חדש</span></div>
+</a>
 <a href="/he/integrations.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
 <div class="font-medium">אינטגרציות</div>
 </a>
@@ -462,6 +470,7 @@
 <div class="container mx-auto px-6 sm:px-6 lg:px-8 relative">
 <div class="hero-split">
 <div class="hero-copy text-center lg:text-start">
+<a href="/he/order-intake-agent.html" class="inline-flex items-center gap-2 mb-5 px-3 py-1.5 rounded-full text-sm font-medium text-white bg-white/10 border border-white/30 hover:bg-white/20 transition-colors" onclick="if(typeof gtag==='function')gtag('event','noa_home_cta',{cta:'hero_pill'})"><span class="px-1.5 py-0.5 rounded bg-[#C9B555] text-black text-xs font-bold">חדש</span>סוכן הזמנות AI<span class="hidden sm:inline">: נועה קולטת הזמנות ל-ERP</span><span aria-hidden="true">←</span></a>
 <h1 class="text-2xl sm:text-3xl md:text-5xl font-bold leading-tight mb-4 px-2">תפסיקו לרדוף אחרי תשלומים — תוכנת גבייה אוטומטית עם סוכן AI</h1>
 <p class="text-sm sm:text-base md:text-lg max-w-3xl mx-auto lg:mx-0 mb-6 sm:mb-8 text-gray-200 px-4">סוכן ה-AI שלכם מתקשר ללקוחות שחייבים, פועל לפי הכללים שלכם, ומשפר את תזרים המזומנים. חסכו 10+ שעות בשבוע על גבייה — בלי לגייס עובד נוסף. עסקים שמשתמשים ב-Seenn רואים שיפור של עד 40% בגביית חובות לקוחות.</p>
 <div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-3 sm:gap-4 px-4">
@@ -989,6 +998,40 @@
 </div>
 </section>
 
+<!-- Noa, the order-intake agent (second product, 2026-12-07). Collections stays
+     the homepage's main topic; this band introduces Noa and sends visitors to
+     /he/order-intake-agent.html. -->
+<section id="noa" class="py-16 md:py-20" style="background-color: #F5F0E8;">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="relative overflow-hidden rounded-3xl shadow-2xl text-white" style="background: #0f1a30 url('../images/hero-aurora-mountains.webp') center / cover no-repeat;">
+<div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(8,14,30,.35), rgba(8,14,30,.7));"></div>
+<div class="relative grid lg:grid-cols-2 gap-10 items-center p-8 md:p-12 lg:p-14">
+<div>
+<span class="inline-block text-xs font-bold px-2.5 py-1 rounded-md bg-[#C9B555] text-black mb-4">חדש · סוכן הזמנות AI</span>
+<h2 class="text-3xl md:text-4xl font-bold leading-tight mb-4">נועה, סוכנת AI לקליטת הזמנות</h2>
+<p class="text-lg text-gray-200 leading-relaxed mb-7">הלקוחות העסקיים שלכם מזמינים בטלפון, בוואטסאפ או במייל, כמו היום. נועה עונה, מתאימה כל שורה לקטלוג, שואלת כשמשהו לא ברור, ומכניסה את ההזמנה ל-ERP בלי הקלדה ידנית. וכשהחשבונית יוצאת, שירה דואגת שהיא תשולם.</p>
+<div class="flex flex-col sm:flex-row gap-3">
+<a href="/he/order-intake-agent.html" class="px-6 py-3 text-center text-base font-bold text-black bg-[#C9B555] rounded-lg hover:bg-[#BFA34A] transition-colors" onclick="if(typeof gtag==='function')gtag('event','noa_home_cta',{cta:'learn'})">הכירו את נועה</a>
+<a href="/he/order-intake-agent.html#try" class="px-6 py-3 text-center text-base font-bold text-white rounded-lg border-2 border-white/80 hover:bg-white/10 transition-colors" onclick="if(typeof gtag==='function')gtag('event','noa_home_cta',{cta:'try'})">נסו אותה בעצמכם</a>
+</div>
+</div>
+<div class="rounded-2xl p-4 text-gray-900 max-w-md w-full mx-auto" style="background: rgba(255,255,255,.97); box-shadow: 0 30px 80px rgba(5,10,25,.45);" role="img" aria-label="המחשה: הזמנה בוואטסאפ הופכת לשורות הזמנה ונכנסת ל-ERP">
+<div class="flex items-center gap-3 rounded-xl p-3 mb-3" style="background:#FBF9F5; border:1px solid #e2ddcf;">
+<span class="flex items-center justify-center w-9 h-9 rounded-lg text-white flex-shrink-0" style="background:#1fa855;"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor"><use href="#ic-wa"></use></svg></span>
+<div><div class="text-xs font-bold text-gray-500">וואטסאפ · קפה רחל · 05:42</div><div class="text-sm">בוקר! 24 חלב, 10 שיבולת וכוסות כמו תמיד</div></div>
+</div>
+<div class="text-sm divide-y divide-dashed divide-gray-200">
+<div class="flex justify-between items-center py-2"><span>חלב 3% 1 ליטר</span><span class="font-bold">×24</span></div>
+<div class="flex justify-between items-center py-2"><span>משקה שיבולת שועל 1 ליטר</span><span class="font-bold">×10</span></div>
+<div class="flex justify-between items-center py-2"><span>כוס נייר 12oz <span class="text-xs text-gray-500">כמו בהזמנה הקודמת</span></span><span class="font-bold">×10</span></div>
+</div>
+<div class="mt-3 flex items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-bold" style="background:#e2f4ea; color:#17794e;"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor"><use href="#ic-check"></use></svg>נכנסה ל-ERP · הזמנה SO-24817</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
 <!-- Testimonials Section -->
 <section class="py-24" style="background-color: #F5F0E8;">
 <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
@@ -1176,6 +1219,7 @@ Seenn מתייחס לאבטחת מידע ברצינות. כל נתוני הלק�
 <h3 class="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-4">מוצרים</h3>
 <ul class="space-y-2">
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="https://app.seenn.ai/auth/signup">שירה - סוכנת גבייה AI</a></li>
+<li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/order-intake-agent.html">סוכן הזמנות AI</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/ai-collection-agent.html">סוכן גבייה AI</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/voice-collection-agent.html">סוכן גבייה קולי</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/whatsapp-collection-agent.html">סוכן גבייה בוואטסאפ</a></li>

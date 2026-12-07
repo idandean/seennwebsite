@@ -86,6 +86,12 @@ Every call, message and payment becomes live AR data your finance team can act o
 - **Refusals flagged:** which clients refused to pay, so you step in only where you're needed.
 - **Learns how your clients pay:** Jess learns each client's payment behaviour to collect better for you. That data stays yours and is never shared.
 
+## New: Noa, the AI order entry agent
+
+Your business customers order by phone, WhatsApp or email, just like today. Noa answers, matches every line to your catalog, asks when something is unclear, and enters the order into your ERP with no manual typing. And when the invoice goes out, Jess makes sure it gets paid.
+
+More: [Noa, the AI order agent](https://www.seenn.ai/order-intake-agent.html)
+
 ## Pricing
 
 Every business collects differently. Tell us about your receivables volume and we'll build a plan around it, priced to match how you work.
@@ -141,6 +147,7 @@ Seenn works as an extension of your business: the AI agent communicates professi
 ## More from Seenn
 
 - [AI collections software](https://www.seenn.ai/collection-software.html)
+- [AI order entry agent (Noa)](https://www.seenn.ai/order-intake-agent.html)
 - [WhatsApp payment reminders](https://www.seenn.ai/whatsapp-reminders.html)
 - [Accounting and ERP integrations](https://www.seenn.ai/integrations.html)
 - [Developer and API resources](https://www.seenn.ai/developers.html)
