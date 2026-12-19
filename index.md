@@ -12,6 +12,12 @@ Your AI agent calls overdue clients, follows your rules, and improves your cash 
 - 10+ hours saved per week
 - 24/7, with no extra headcount
 
+## Customer stories
+
+**Moran Cleaning Technologies** (industrial washing machines and cleaning solutions) connects to Seenn directly through SAP Business One. Jess works inside their SAP: she syncs several times a day, attaches the invoice to the reminders customers receive, calls customers who haven't paid, hands over to the team when a customer asks for a person, and stops when the invoice closes in SAP. According to Moran's management, late debt and DSO went down, and the team hardly calls or chases customers itself.
+
+**Itzik Forklift Services** (forklift sales and service since 1994) works from an Excel debt report it uploads a few times a week. 77% of the debts Jess worked are already closed, half of them within 17 days of her first contact, and she has made 2,000+ collection calls since March 2026 (measured on 86 debts Jess contacted, July to December 2026; a debt counts as closed when it drops off the debt report). Revital at Itzik Forklift Services recommends Seenn.
+
 ## How does Seenn reach clients who owe you money?
 
 Seenn's AI agent, Jess, reaches every overdue client on the channels they actually answer: a natural-voice phone call, official WhatsApp Business, and email. She answers replies, closes the loop when the money lands, and decides when to make contact again. The phone call leads, because a conversation moves invoices that emails don't.
