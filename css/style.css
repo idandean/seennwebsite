@@ -1753,9 +1753,10 @@ body {
 .cust-name { font-family: 'Montserrat', 'Heebo', sans-serif; font-size: 1.0625rem; font-weight: 600; line-height: 1.3; color: #111827; margin: 0; }
 .cust-meta { font-size: .875rem; line-height: 1.5; color: #6B7280; margin: .25rem 0 0; }
 .cust-story { font-size: 1.0625rem; line-height: 1.65; color: #1F2937; margin: 0 0 1.25rem; max-width: 38rem; }
-.cust-figures { display: flex; flex-wrap: wrap; gap: 1.25rem 2.75rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }
-.cust-fig { min-width: 7rem; }
-.cust-num { display: block; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 1.625rem; line-height: 1.1; color: #111827; direction: ltr; unicode-bidi: isolate; }
+.cust-figures { display: grid; grid-template-columns: repeat(3, minmax(0, 11rem)); gap: 1.25rem 2rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }
+.cust-fig { min-width: 0; }
+.cust-num { display: block; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 1.625rem; line-height: 1.1; color: #111827; direction: ltr; unicode-bidi: isolate; text-align: left; }
+[dir="rtl"] .cust-num { text-align: right; }
 .cust-lbl { display: block; font-size: .8125rem; line-height: 1.4; color: #6B7280; margin-top: .3rem; max-width: 11rem; }
 .cust-said { font-size: .9375rem; font-weight: 600; color: #111827; margin: 0 0 .5rem; }
 .cust-points { margin: 0 0 .25rem; padding-inline-start: 1.125rem; list-style: disc; color: #374151; font-size: 1rem; line-height: 1.6; }
@@ -1767,7 +1768,6 @@ body {
   .cust-section { padding: 3.5rem 1.25rem 1rem; }
   .cust-entry { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding: 1.75rem 0; }
   .cust-id { flex-direction: row; align-items: center; gap: 1rem; }
-  .cust-figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-  .cust-fig { min-width: 0; }
+  .cust-figures { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
   .cust-num { font-size: 1.375rem; }
 }
