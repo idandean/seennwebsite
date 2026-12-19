@@ -198,15 +198,16 @@
   </url>
   <url>
     <loc>https://www.seenn.ai/he/priority-collection.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="he" href="https://www.seenn.ai/he/priority-collection.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/he/priority-collection.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seenn.ai/priority-erp-collections.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/priority-erp-collections.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.seenn.ai/he/sap-collection.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="he" href="https://www.seenn.ai/he/sap-collection.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seenn.ai/sap-collections.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/sap-collections.html" />
@@ -467,10 +468,19 @@
   <!-- English integration pages and comparisons (2026-11-21) -->
   <url>
     <loc>https://www.seenn.ai/sap-collections.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seenn.ai/sap-collections.html" />
     <xhtml:link rel="alternate" hreflang="he" href="https://www.seenn.ai/he/sap-collection.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/sap-collections.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.seenn.ai/priority-erp-collections.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seenn.ai/priority-erp-collections.html" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.seenn.ai/he/priority-collection.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/priority-erp-collections.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
