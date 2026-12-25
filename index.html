@@ -45,37 +45,6 @@
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
 <script src="js/script.js"></script>
 <link href="css/style.css" rel="stylesheet"/>
-<!-- In-browser voice demo. The stylesheet must load in <head> so the mount
-     reserves its height before first paint; livekit-client is fetched only
-     when a visitor actually clicks the orb. -->
-<link href="css/voice-demo.css" rel="stylesheet"/>
-<!-- Live voice demo, recorded. The controlled staging test passed, so the
-     recorded flow is now public.
-
-     `recordingConsentMode: 'required'` means a visitor is shown the server's
-     consent wording and must press the affirmative button before anything
-     happens at all — no microphone, no Turnstile, no session request, no
-     LiveKit. The wording itself is not here: it is fetched from the backend's
-     immutable catalog for the visitor's resolved language, and if it cannot be
-     loaded the demo fails closed rather than recording anyone silently.
-
-     Both values below are public by design: a Supabase PUBLISHABLE key and a
-     Cloudflare Turnstile SITE key, shipped to every browser that loads the
-     widget. No secret belongs here.
-
-     KILL SWITCH — to turn the demo off site-wide without touching this block,
-     add to <head>:  <meta name="seenn:public-demo-mode" content="disabled">
-     A kill switch can only ever disable; it can never enable. -->
-<script>
-  window.SEENN_VOICE_DEMO = {
-    publicDemoMode: 'enabled',
-    recordingConsentMode: 'required',
-    endpointBaseUrl: 'https://oonqpttzpamtxiifitvf.supabase.co',
-    anonKey: 'sb_publishable_NvlifnKa0ZVG6p4mMZBJHQ_kNDpWup4',
-    turnstileSiteKey: '0x4AAAAAAEEN9zjBnCHDnqNy'
-  };
-</script>
-<script defer src="js/voice-demo.js"></script>
 
 <!-- Structured Data -->
 <script type="application/ld+json">
@@ -415,12 +384,11 @@
 <main>
 <section class="relative pt-16 sm:pt-24 pb-24 sm:pb-32 text-white overflow-hidden" style="min-height: 60vh; background-image: url('images/hero-aurora-mountains.webp'); background-size: cover; background-position: center; background-repeat: no-repeat;">
 <div class="container mx-auto px-6 sm:px-6 lg:px-8 relative">
-<div class="hero-split">
-<div class="hero-copy text-center lg:text-start">
+<div class="hero-copy max-w-4xl mx-auto text-center">
 <a href="/order-intake-agent.html" class="inline-flex items-center gap-2 mb-5 px-3 py-1.5 rounded-full text-sm font-medium text-white bg-white/10 border border-white/30 hover:bg-white/20 transition-colors" onclick="if(typeof gtag==='function')gtag('event','noa_home_cta',{cta:'hero_pill'})"><span class="px-1.5 py-0.5 rounded bg-[#C9B555] text-black text-xs font-bold">New</span>AI order agent<span class="hidden sm:inline">: Noa takes orders into your ERP</span><span aria-hidden="true">→</span></a>
 <h1 class="text-2xl sm:text-3xl md:text-5xl font-bold leading-tight mb-4 px-2" data-i18n="heroTitle">Stop Chasing Payments. Your AI Accounts Receivable Agent Collects Automatically.</h1>
-<p class="text-sm sm:text-base md:text-lg max-w-3xl mx-auto lg:mx-0 mb-6 sm:mb-8 text-gray-200 px-4" data-i18n="heroSubtitle">Your AI agent calls overdue clients, follows your rules, and improves your cash flow. Save 10+ hours a week on AR — no extra staff needed. Businesses using Seenn see up to 40% improvement in payment recovery.</p>
-<div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-3 sm:gap-4 px-4">
+<p class="text-sm sm:text-base md:text-lg max-w-3xl mx-auto mb-6 sm:mb-8 text-gray-200 px-4" data-i18n="heroSubtitle">Your AI agent calls overdue clients, follows your rules, and improves your cash flow. Save 10+ hours a week on AR — no extra staff needed. Businesses using Seenn see up to 40% improvement in payment recovery.</p>
+<div class="flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-4 px-4">
 <a class="w-full sm:w-auto px-6 sm:px-8 py-3 text-base sm:text-lg font-medium text-black bg-[#C9B555] rounded-lg hover:bg-[#BFA34A] transition-colors text-center" href="#" onclick="openDemoModal(); return false;" data-i18n="requestDemoBtn">Request a Demo</a>
 </div>
 
@@ -443,14 +411,6 @@
 </div>
 </div>
 
-<!-- Interactive secondary experience. The business CTA above remains the
-     primary action; this invites a visitor to hear the product instead of
-     reading about it. Nothing loads and no microphone is touched until a
-     deliberate click. -->
-<div class="hero-demo">
-<div class="svd-mount" data-seenn-voice-demo></div>
-</div>
-</div>
 </div>
 
 <!-- Wavy divider -->

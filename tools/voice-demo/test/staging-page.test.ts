@@ -130,30 +130,11 @@ describe('staging page — controlled activation resolves the exact staging targ
   });
 });
 
-describe('homepages now run the same recorded configuration', () => {
-  // The staged rollout is complete: the homepages run the same recorded flow
-  // the staging page proved. Detailed coverage lives in
-  // hero-integration.test.ts.
-  it('use identical values to the staging page', () => {
+describe('homepages no longer run the demo', () => {
+  // Detailed coverage lives in hero-integration.test.ts.
+  it('carry no demo configuration', () => {
     for (const page of HOMEPAGES) {
-      const html = read(page);
-      expect(html, page).toContain(EXPECTED.endpointBaseUrl);
-      expect(html, page).toContain(EXPECTED.anonKey);
-      expect(html, page).toContain(EXPECTED.turnstileSiteKey);
-    }
-  });
-
-  it('are switched on, with consent required', () => {
-    for (const page of HOMEPAGES) {
-      const html = read(page);
-      expect(html, page).toMatch(/publicDemoMode:\s*'enabled'/);
-      expect(html, page).toMatch(/recordingConsentMode:\s*'required'/);
-    }
-  });
-
-  it('no longer hide their mounts', () => {
-    for (const page of HOMEPAGES) {
-      expect(read(page), page).not.toMatch(/data-seenn-voice-demo\s+hidden/);
+      expect(read(page), page).not.toContain('SEENN_VOICE_DEMO');
     }
   });
 

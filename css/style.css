@@ -594,10 +594,6 @@ body {
   .hero-channels__label { display: none; }
 }
 
-@media (min-width: 1024px) {
-  .hero-channels { justify-content: flex-start; padding-inline: 0; }
-}
-
 /* ---------- The showcase ---------- */
 
 .chan-section {

@@ -1,11 +1,8 @@
 /**
- * The voice demo as part of the first fold of the live homepages.
+ * The live homepages without the voice demo, and the widget's own card copy.
  *
- * Two things are being protected at once, and they pull in opposite
- * directions: the demo must actually be ON, and the existing sales funnel —
- * headline, supporting copy, primary CTA and its analytics — must be exactly
- * as it was. The demo is a secondary, interactive experience, not a
- * replacement for the business CTA.
+ * The demo is off both homepages; the sales funnel (headline, supporting copy,
+ * primary CTA and its analytics) must stay intact.
  *
  * Assertions read the COMMITTED HTML, so they fail when a page changes rather
  * than only when a test does.
@@ -52,76 +49,21 @@ beforeEach(() => {
   });
 });
 
-/**
- * The recorded demo is public. Both homepages run it, and both require the
- * visitor to accept the server's consent wording before anything happens.
- */
-describe('the recorded demo is live on both homepages', () => {
-  it.each(HOMEPAGES)('%s carries the working configuration', (page) => {
-    const inline = inlineConfigOf(read(page));
-    expect(inline.publicDemoMode).toBe('enabled');
-    expect(inline.endpointBaseUrl).toBe(LIVE.endpointBaseUrl);
-    expect(inline.anonKey).toBe(LIVE.anonKey);
-    expect(inline.turnstileSiteKey).toBe(LIVE.turnstileSiteKey);
-  });
-
-  /**
-   * Connection values only, not the whole block.
-   *
-   * What this guards is that no public page can point at a different Supabase
-   * project or a different Turnstile key than the one that was vetted. Consent
-   * mode is deliberately excluded: staging is where recording gets switched on
-   * first, and a strict deep-equal here would either block that or drag the
-   * public pages along with it. The rule that actually matters for consent is
-   * asserted separately, below.
-   */
-  it.each(HOMEPAGES)('%s reuses the staging page connection values', (page) => {
-    const home = inlineConfigOf(read(page));
-    const staging = inlineConfigOf(read('voice-demo-staging.html'));
-    // publicDemoMode is deliberately absent: staging runs, the homepages do
-    // not. What must never diverge is where a page would point if it did.
-    for (const key of ['endpointBaseUrl', 'anonKey', 'turnstileSiteKey'] as const) {
-      expect(home[key]).toEqual(staging[key]);
-    }
-  });
-
-  /**
-   * Recording is on, so consent must be too. A page that records without
-   * this flag would open a microphone having shown nobody anything, which is
-   * the single failure this whole gate exists to prevent.
-   */
-  it.each(HOMEPAGES)('%s requires consent before recording', (page) => {
-    const inline = inlineConfigOf(read(page));
-    expect(inline.recordingConsentMode).toBe('required');
-    expect(resolveConfig({ inline }).recordingConsentMode).toBe('required');
-  });
-
-  it('every page that runs the demo requires consent — no exceptions', () => {
-    for (const page of ['index.html', 'he/index.html', 'voice-demo-staging.html']) {
-      const config = resolveConfig({ inline: inlineConfigOf(read(page)) });
-      if (config.publicDemoMode !== 'enabled') continue;
-      expect(config.recordingConsentMode, page).toBe('required');
-    }
-  });
-
-  it.each(HOMEPAGES)('%s resolves to a runnable widget', (page) => {
-    const config = resolveConfig({ inline: inlineConfigOf(read(page)) });
-    expect(config.publicDemoMode).toBe('enabled');
-    expect(unavailableReason(config)).toBeNull();
-  });
-
-  it.each(HOMEPAGES)('%s no longer ships the mount hidden', (page) => {
-    expect(read(page)).toMatch(/data-seenn-voice-demo(?!\s+hidden)/);
-    expect(read(page)).not.toMatch(/data-seenn-voice-demo\s+hidden/);
-  });
-
-  it.each(HOMEPAGES)('%s loads the config before the bundle', (page) => {
+/** The demo was removed from both homepages on 2026-12-25. */
+describe('the voice demo is off both homepages', () => {
+  it.each(HOMEPAGES)('%s ships no mount, config, bundle or stylesheet', (page) => {
     const html = read(page);
-    expect(html.indexOf('SEENN_VOICE_DEMO')).toBeLessThan(html.indexOf('voice-demo.js'));
+    expect(html).not.toContain('data-seenn-voice-demo');
+    expect(html).not.toContain('SEENN_VOICE_DEMO');
+    expect(html).not.toContain('voice-demo.js');
+    expect(html).not.toContain('voice-demo.css');
   });
 
-  it.each(HOMEPAGES)('%s documents the one-line kill switch', (page) => {
-    expect(read(page)).toContain('seenn:public-demo-mode');
+  it('the staging page, which still runs the demo, requires consent', () => {
+    const config = resolveConfig({ inline: inlineConfigOf(read('voice-demo-staging.html')) });
+    expect(config.publicDemoMode).toBe('enabled');
+    expect(config.recordingConsentMode).toBe('required');
+    expect(unavailableReason(config)).toBeNull();
   });
 
   it('the meta kill switch still overrides an enabled page', () => {
@@ -130,7 +72,7 @@ describe('the recorded demo is live on both homepages', () => {
     meta.setAttribute('content', 'disabled');
     document.head.appendChild(meta);
 
-    const config = resolveConfig({ inline: inlineConfigOf(read('index.html')) });
+    const config = resolveConfig({ inline: inlineConfigOf(read('voice-demo-staging.html')) });
     expect(config.publicDemoMode).toBe('disabled');
   });
 });
@@ -165,14 +107,6 @@ describe('the existing sales funnel is untouched', () => {
     const html = read(page);
     expect(html).toContain('googletagmanager.com/gtag/js');
     expect(html).toContain('<nav');
-  });
-
-  it('the voice demo does not replace the CTA — both are present', () => {
-    for (const [page] of HOMEPAGES) {
-      const html = read(page);
-      expect(html.indexOf('openDemoModal()')).toBeGreaterThan(-1);
-      expect(html.indexOf('data-seenn-voice-demo')).toBeGreaterThan(-1);
-    }
   });
 });
 
