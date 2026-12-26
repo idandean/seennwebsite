@@ -92,14 +92,14 @@ Your business customers order by phone, WhatsApp or email, just like today. Noa 
 
 More: [Noa, the AI order agent](https://www.seenn.ai/order-intake-agent.html)
 
-## What we're building next (early access)
+## More agents for your business
 
-We also run a family forklift business. New agents are built there first and tested on real work, before we offer them to anyone else. Neither of these is for sale yet:
+We also run a family forklift business, so we know this work from the inside.
 
-- **AI Parts Desk (coming soon):** describe the part and the machine in plain words, and it finds the right part number in the manufacturer's catalog. Stock, prices and the quote come next. More: [AI spare parts lookup](https://www.seenn.ai/ai-parts-lookup.html)
-- **AI Service-to-Invoice (coming soon):** the technician reports the finished job by voice message or text, and the service report and the invoice are ready for your team to approve. More: [AI service report to invoice](https://www.seenn.ai/service-report-to-invoice.html)
+- **AI Parts Desk:** describe the part and the machine in plain words, and it finds the right part number in the manufacturer's catalog. Your team checks and confirms. More: [AI spare parts lookup](https://www.seenn.ai/ai-parts-lookup.html)
+- **AI Service-to-Invoice:** the technician reports the finished job by voice message or text, and the service report and the invoice are ready for your team to approve. More: [AI service report to invoice](https://www.seenn.ai/service-report-to-invoice.html)
 
-Tell us which manual job takes your team the most hours: [join early access](https://www.seenn.ai/early-access.html).
+To get started, [leave your details](https://www.seenn.ai/agents.html#join) and we'll contact you.
 
 ## Customer stories
 

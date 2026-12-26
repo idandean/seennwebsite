@@ -62,6 +62,8 @@ describe('vercel.json: Markdown negotiation and agent 404s', () => {
       ['/he/index.html', '/he/'],
       ['/blog/index.html', '/blog/'],
       ['/he/blog/index.html', '/he/blog/'],
+      ['/early-access.html', '/agents.html'],
+      ['/he/early-access.html', '/he/agents.html'],
       ['/:path*', 'https://www.seenn.ai/:path*'],
       ['/:path*', 'https://www.seenn.ai/:path*'],
     ]);

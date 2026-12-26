@@ -5,6 +5,8 @@
     { "source": "/he/index.html", "destination": "/he/", "permanent": true },
     { "source": "/blog/index.html", "destination": "/blog/", "permanent": true },
     { "source": "/he/blog/index.html", "destination": "/he/blog/", "permanent": true },
+    { "source": "/early-access.html", "destination": "/agents.html", "permanent": true },
+    { "source": "/he/early-access.html", "destination": "/he/agents.html", "permanent": true },
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "seenn.ai" }],

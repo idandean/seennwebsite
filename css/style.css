@@ -1772,13 +1772,12 @@ body {
   .cust-num { font-size: 1.375rem; }
 }
 
-/* ---------- Coming-soon agents (2026-12-21) ----------
-   .nav-badge: "New" / "Soon" next to a product in the header menus.
-   .next-*: the small "What we're building next" strip on the homepage,
-   between customer stories and pricing. It links to the coming-soon pages. */
+/* ---------- More agents (2026-12-26) ----------
+   .nav-badge: "New" next to a product in the header menus.
+   .next-*: the small "More agents" strip on the homepage,
+   between customer stories and pricing. It links to the agent pages. */
 .nav-badge { display: inline-block; font-size: .625rem; font-weight: 700; line-height: 1.4; padding: .1rem .4rem; border-radius: .25rem; vertical-align: middle; }
 .nav-badge--new { background: #C9B555; color: #000; }
-.nav-badge--soon { background: #fdf0d5; color: #8a5a00; }
 .next-section { background-color: #F5F0E8; padding: 3.5rem 1.25rem 1rem; }
 .next-wrap { max-width: 64rem; margin: 0 auto; }
 .next-kicker { display: inline-block; font-family: 'Montserrat', sans-serif; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #7a6619; margin-bottom: .5rem; }
