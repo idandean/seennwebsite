@@ -739,9 +739,16 @@ function toggleMobileMenu() {
 }
 
 // Demo Modal Functions
-function openDemoModal() {
+function openDemoModal(product) {
     document.getElementById('demoModal').style.display = 'block';
     document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    // Optional: preselect the product the visitor came from, e.g. openDemoModal('parts').
+    // Keys are the data-key values on the #demoProduct options.
+    var select = document.getElementById('demoProduct');
+    if (select && typeof product === 'string') {
+        var option = select.querySelector('option[data-key="' + product + '"]');
+        if (option) select.value = option.value;
+    }
 }
 
 function closeDemoModal() {

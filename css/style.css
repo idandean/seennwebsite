@@ -1771,3 +1771,30 @@ body {
   .cust-figures { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
   .cust-num { font-size: 1.375rem; }
 }
+
+/* ---------- Coming-soon agents (2026-12-21) ----------
+   .nav-badge: "New" / "Soon" next to a product in the header menus.
+   .next-*: the small "What we're building next" strip on the homepage,
+   between customer stories and pricing. It links to the coming-soon pages. */
+.nav-badge { display: inline-block; font-size: .625rem; font-weight: 700; line-height: 1.4; padding: .1rem .4rem; border-radius: .25rem; vertical-align: middle; }
+.nav-badge--new { background: #C9B555; color: #000; }
+.nav-badge--soon { background: #fdf0d5; color: #8a5a00; }
+.next-section { background-color: #F5F0E8; padding: 3.5rem 1.25rem 1rem; }
+.next-wrap { max-width: 64rem; margin: 0 auto; }
+.next-kicker { display: inline-block; font-family: 'Montserrat', sans-serif; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #7a6619; margin-bottom: .5rem; }
+.next-title { font-family: 'Montserrat', 'Heebo', sans-serif; font-size: clamp(1.375rem, 2.4vw, 1.75rem); font-weight: 700; line-height: 1.25; color: #111827; margin: 0 0 .5rem; }
+.next-lead { font-size: 1rem; line-height: 1.6; color: #4B5563; max-width: 40rem; margin: 0 0 1.75rem; }
+.next-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.next-card { display: flex; flex-direction: column; gap: .5rem; padding: 1.5rem; border-radius: 1rem; background: #FBF9F5; border: 1px solid #DDD5C7; color: inherit; text-decoration: none; transition: border-color .2s, background-color .2s; }
+.next-card:hover { border-color: #C9B555; background: #FFFFFF; }
+.next-card--ask { background: transparent; border-style: dashed; }
+.next-status { align-self: flex-start; font-size: .75rem; font-weight: 700; padding: .2rem .55rem; border-radius: 999px; background: #fdf0d5; color: #8a5a00; }
+.next-name { font-family: 'Montserrat', 'Heebo', sans-serif; font-size: 1.125rem; font-weight: 700; line-height: 1.3; color: #111827; margin: 0; }
+.next-desc { font-size: .9375rem; line-height: 1.6; color: #374151; margin: 0; }
+.next-link { margin-top: auto; padding-top: .5rem; font-size: .9rem; font-weight: 700; color: #7a6619; }
+.next-card:focus-visible { outline: 3px solid #6A2FF9; outline-offset: 2px; }
+@media (max-width: 959px) { .next-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639px) {
+  .next-section { padding: 2.5rem 1.25rem .5rem; }
+  .next-grid { grid-template-columns: minmax(0, 1fr); }
+}

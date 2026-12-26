@@ -92,6 +92,15 @@ Your business customers order by phone, WhatsApp or email, just like today. Noa 
 
 More: [Noa, the AI order agent](https://www.seenn.ai/order-intake-agent.html)
 
+## What we're building next (early access)
+
+We also run a family forklift business. New agents are built there first and tested on real work, before we offer them to anyone else. Neither of these is for sale yet:
+
+- **AI Parts Desk (coming soon):** describe the part and the machine in plain words, and it finds the right part number in the manufacturer's catalog. Stock, prices and the quote come next. More: [AI spare parts lookup](https://www.seenn.ai/ai-parts-lookup.html)
+- **AI Service-to-Invoice (coming soon):** the technician reports the finished job by voice message or text, and the service report and the invoice are ready for your team to approve. More: [AI service report to invoice](https://www.seenn.ai/service-report-to-invoice.html)
+
+Tell us which manual job takes your team the most hours: [join early access](https://www.seenn.ai/early-access.html).
+
 ## Customer stories
 
 **Moran Cleaning Technologies** (industrial washing machines and cleaning solutions) connects to Seenn directly through SAP Business One. Jess works inside their SAP: she syncs several times a day, attaches the invoice to the reminders customers receive, calls customers who haven't paid, hands over to the team when a customer asks for a person, and stops when the invoice closes in SAP. According to Moran's management, late debt and DSO went down, and the team hardly calls or chases customers itself.

@@ -257,61 +257,29 @@
 </button>
 <div class="absolute left-0 rtl:left-auto rtl:right-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" style="background-color: rgba(245, 240, 232, 0.98);">
 <div class="py-2">
-<a href="https://app.seenn.ai/auth/signup" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold" data-i18n="jessProduct">Jess - Account Receivable AI Agent</div>
-<div class="text-xs text-gray-600 mt-1" data-i18n="jessProductDesc">Automate accounts receivable</div>
-</a>
+<!-- Products (2026-12-21): one list, live agents first; "Soon" marks agents
+     that are not for sale yet. Integrations moved to the top bar. -->
 <a href="/ai-collections-agent.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold">AI Collections Agent</div>
-<div class="text-xs text-gray-600 mt-1">Phone, WhatsApp and email until it's paid</div>
+<div class="font-semibold flex items-center gap-2">Jess · AI Collections</div>
+<div class="text-xs text-gray-600 mt-1">Collects overdue invoices by phone, WhatsApp and email</div>
 </a>
 <a href="/order-intake-agent.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold flex items-center gap-2">AI Order Agent · Noa <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#C9B555] text-black">New</span></div>
+<div class="font-semibold flex items-center gap-2">Noa · AI Orders <span class="nav-badge nav-badge--new">New</span></div>
 <div class="text-xs text-gray-600 mt-1">Phone, WhatsApp and email orders, straight into your ERP</div>
 </a>
-<a href="/integrations.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold">Integrations</div>
-<div class="text-xs text-gray-600 mt-1">QuickBooks, Xero, NetSuite, SAP &amp; more</div>
+<a href="/ai-parts-lookup.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-semibold flex items-center gap-2">AI Parts Desk <span class="nav-badge nav-badge--soon">Soon</span></div>
+<div class="text-xs text-gray-600 mt-1">Finds the right spare part in the maker's catalog</div>
+</a>
+<a href="/service-report-to-invoice.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-semibold flex items-center gap-2">AI Service-to-Invoice <span class="nav-badge nav-badge--soon">Soon</span></div>
+<div class="text-xs text-gray-600 mt-1">The technician reports the job, the invoice is ready</div>
 </a>
 </div>
 </div>
 </div>
 
-<!-- Channels. Same dropdown mechanics as Products above; each row opens
-     that channel's panel in the showcase. -->
-<div class="relative group">
-<button class="text-sm font-medium text-gray-800 hover:text-primary transition-colors flex items-center gap-1" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;">
-<span data-i18n="channels">Channels</span>
-<svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-</svg>
-</button>
-<div class="navchan-menu absolute left-0 rtl:left-auto rtl:right-0 mt-2 w-72 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" style="background-color: rgba(245, 240, 232, 0.98);">
-<div class="py-2">
-<a href="#channels" class="navchan" data-channel="phone">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
-<span>
-<span class="navchan__name" data-i18n="chanPhone">Phone call</span>
-<span class="navchan__desc" data-i18n="chanPhoneSub">Natural-voice calls that follow your rules</span>
-</span>
-</a>
-<a href="#channels" class="navchan navchan--wa" data-channel="whatsapp">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
-<span>
-<span class="navchan__name" data-i18n="chanWhatsapp">WhatsApp</span>
-<span class="navchan__desc" data-i18n="chanWaSub">Payment links, and she answers replies</span>
-</span>
-</a>
-<a href="#channels" class="navchan" data-channel="email">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-mail"></use></svg>
-<span>
-<span class="navchan__name" data-i18n="chanEmail">Email</span>
-<span class="navchan__desc" data-i18n="chanMailSub">On-brand follow-up, logged to your system</span>
-</span>
-</a>
-</div>
-</div>
-</div>
+<a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="/integrations.html">Integrations</a>
 <a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="#pricing" data-i18n="pricing">Pricing</a>
 <a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="/blog/" data-i18n="blog">Blog</a>
 <a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="about.html" data-i18n="aboutUs">About</a>
@@ -339,34 +307,20 @@
 <div class="px-4 py-4 space-y-3">
 <div class="border-b border-gray-200 pb-3">
 <div class="font-semibold text-gray-800 mb-2" style="font-family: 'Montserrat', sans-serif;" data-i18n="products">Products</div>
-<a href="https://app.seenn.ai/auth/signup" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium" data-i18n="jessProduct">Jess - Account Receivable AI Agent</div>
-</a>
 <a href="/ai-collections-agent.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium">AI Collections Agent</div>
+<div class="font-medium">Jess · AI Collections</div>
 </a>
 <a href="/order-intake-agent.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium">AI Order Agent · Noa <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#C9B555] text-black">New</span></div>
+<div class="font-medium">Noa · AI Orders <span class="nav-badge nav-badge--new">New</span></div>
 </a>
-<a href="/integrations.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium">Integrations</div>
+<a href="/ai-parts-lookup.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-medium">AI Parts Desk <span class="nav-badge nav-badge--soon">Soon</span></div>
 </a>
-</div>
-<div class="border-b border-gray-200 pb-3">
-<div class="font-semibold text-gray-800 mb-2" style="font-family: 'Montserrat', sans-serif;" data-i18n="channels">Channels</div>
-<a href="#channels" onclick="toggleMobileMenu()" class="navchan rounded-lg" data-channel="phone">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
-<span><span class="navchan__name" data-i18n="chanPhone">Phone call</span></span>
-</a>
-<a href="#channels" onclick="toggleMobileMenu()" class="navchan navchan--wa rounded-lg" data-channel="whatsapp">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
-<span><span class="navchan__name" data-i18n="chanWhatsapp">WhatsApp</span></span>
-</a>
-<a href="#channels" onclick="toggleMobileMenu()" class="navchan rounded-lg" data-channel="email">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-mail"></use></svg>
-<span><span class="navchan__name" data-i18n="chanEmail">Email</span></span>
+<a href="/service-report-to-invoice.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-medium">AI Service-to-Invoice <span class="nav-badge nav-badge--soon">Soon</span></div>
 </a>
 </div>
+<a href="/integrations.html" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;">Integrations</a>
 <a href="#pricing" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;" data-i18n="pricing">Pricing</a>
 <a href="/blog/" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;" data-i18n="blog">Blog</a>
 <a href="about.html" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;" data-i18n="aboutUs">About</a>
@@ -984,6 +938,36 @@ Your browser does not support the video tag.
 </div>
 </section>
 
+<!-- What we're building next (2026-12-21). A small teaser, not a
+     product section: the homepage stays on collections, and early-access agents live on
+     /early-access.html. Styles .next-* in css/style.css. -->
+<section id="next" class="next-section" aria-labelledby="next-title">
+<div class="next-wrap">
+<span class="next-kicker">Early access</span>
+<h2 id="next-title" class="next-title">What we're building next</h2>
+<p class="next-lead">We also run a family forklift business. New agents are built there first and tested on real work, before we offer them to anyone else.</p>
+<div class="next-grid">
+<a class="next-card" href="/ai-parts-lookup.html">
+<span class="next-status">Soon</span>
+<h3 class="next-name">AI Parts Desk</h3>
+<p class="next-desc">Describe the part and the machine in plain words. It finds the right part number in the manufacturer's catalog. Stock, prices and the quote come next.</p>
+<span class="next-link">See how it works →</span>
+</a>
+<a class="next-card" href="/service-report-to-invoice.html">
+<span class="next-status">Soon</span>
+<h3 class="next-name">AI Service-to-Invoice</h3>
+<p class="next-desc">The technician reports the finished job by voice message or text. The service report and the invoice are ready for your team to approve.</p>
+<span class="next-link">See how it works →</span>
+</a>
+<a class="next-card next-card--ask" href="/early-access.html#join">
+<h3 class="next-name">Your workflow next?</h3>
+<p class="next-desc">Tell us which manual job takes your team the most hours. Early-access partners help decide what we build next.</p>
+<span class="next-link">Join early access →</span>
+</a>
+</div>
+</div>
+</section>
+
 <!-- Pricing Section -->
 <section id="pricing" class="py-24" style="background-color: #F5F0E8;">
 <div class="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -1120,6 +1104,9 @@ document.querySelectorAll('.faq-toggle').forEach(function(btn) {
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/collection-software.html">Collections Software</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/ai-collections-agent.html">AI Collections Agent</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/order-intake-agent.html">AI Order Agent</a></li>
+<li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/ai-parts-lookup.html">AI Parts Desk (soon)</a></li>
+<li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/service-report-to-invoice.html">AI Service-to-Invoice (soon)</a></li>
+<li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/early-access.html">Early access</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/ai-collection-calls.html">AI Collection Calls</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/whatsapp-reminders.html">WhatsApp Reminders</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/whatsapp-payment-reminder-templates.html">WhatsApp Reminder Templates</a></li>
@@ -1193,6 +1180,19 @@ document.querySelectorAll('.faq-toggle').forEach(function(btn) {
 <div style="margin-bottom: 1rem;">
 <label style="display: block; margin-bottom: 0.5rem; color: #333; font-weight: 500; font-family: 'Montserrat', sans-serif;" data-i18n="company">Company *</label>
 <input type="text" name="company" required style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 0.5rem; font-family: 'Montserrat', sans-serif; background-color: white;">
+</div>
+<!-- Which product the lead is about (2026-12-21). The option text is what the
+     lead email shows; data-key lets openDemoModal('parts') preselect it. -->
+<div style="margin-bottom: 1rem;">
+<label for="demoProduct" style="display: block; margin-bottom: 0.5rem; color: #333; font-weight: 500; font-family: 'Montserrat', sans-serif;">Which product interests you?</label>
+<select id="demoProduct" name="product" style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 0.5rem; font-family: 'Montserrat', sans-serif; background-color: white;">
+<option value="">Choose a product</option>
+<option data-key="collections">Jess · AI Collections</option>
+<option data-key="orders">Noa · AI Orders</option>
+<option data-key="parts">AI Parts Desk (coming soon)</option>
+<option data-key="service">AI Service-to-Invoice (coming soon)</option>
+<option data-key="several">More than one / not sure yet</option>
+</select>
 </div>
 
 <div style="margin-bottom: 1rem;">

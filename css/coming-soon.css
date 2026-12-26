@@ -1,0 +1,54 @@
+/* Coming-soon agent pages (2026-12-21): /early-access.html, /ai-parts-lookup.html,
+   /service-report-to-invoice.html. Builds on the Noa page's .oi-* styles
+   (css/order-intake.css, loaded first); every rule here is scoped to .ea-*. */
+
+/* Hero side card: Seenn's agents with New / Soon */
+.ea-status { background: rgba(255, 255, 255, .97); color: var(--oi-ink); border-radius: 1.25rem; padding: 1.25rem 1.4rem; box-shadow: 0 30px 80px rgba(5, 10, 25, .45); max-width: 28rem; width: 100%; margin: 0 auto; }
+.ea-status-title { font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--oi-muted); margin: 0 0 .25rem; }
+.ea-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-top: 1px dashed var(--oi-line); color: inherit; text-decoration: none; }
+.ea-row:first-of-type { border-top: 0; }
+.ea-row:hover b { text-decoration: underline; }
+.ea-row b { display: block; font-weight: 800; }
+.ea-row small { display: block; color: var(--oi-muted); font-size: .85rem; margin-top: .1rem; }
+.ea-pill { flex: 0 0 auto; font-size: .75rem; font-weight: 800; padding: .25rem .65rem; border-radius: 999px; }
+.ea-pill--new { background: var(--oi-gold); color: #111; }
+.ea-pill--soon { background: var(--oi-ask-bg); color: var(--oi-ask); }
+
+/* Three-step "how early access works" */
+.ea-how { display: grid; gap: 1rem; margin-top: 1.75rem; }
+@media (min-width: 768px) { .ea-how { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ea-how .oi-card { padding: 1.4rem; }
+.ea-num { display: block; font-family: 'Montserrat', 'Inter', sans-serif; font-weight: 800; color: var(--oi-gold-d); font-size: .9rem; margin-bottom: .35rem; }
+.ea-how p { color: var(--oi-ink2); line-height: 1.65; margin-top: .35rem; }
+
+/* Two-column product block, numbered steps, notes */
+.ea-grid { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 960px) { .ea-grid { grid-template-columns: 1.05fr .95fr; gap: 3.5rem; } }
+.ea-narrow { max-width: 48rem; }
+.ea-steps { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; counter-reset: ea; }
+.ea-steps li { display: grid; grid-template-columns: 2rem 1fr; gap: .8rem; align-items: start; }
+.ea-steps li::before { counter-increment: ea; content: counter(ea); width: 2rem; height: 2rem; border-radius: 50%; background: var(--oi-ink); color: #fff; font-weight: 800; font-size: .9rem; display: flex; align-items: center; justify-content: center; }
+.ea-steps li.is-next::before { background: transparent; color: var(--oi-muted); border: 1.5px dashed var(--oi-muted); }
+.ea-steps b { display: block; color: var(--oi-ink); }
+.ea-steps span { color: var(--oi-ink2); line-height: 1.6; }
+.ea-tag { display: inline-block; margin-inline-start: .4rem; font-size: .7rem; font-weight: 800; padding: .1rem .45rem; border-radius: 999px; background: var(--oi-sand2); color: var(--oi-muted); vertical-align: middle; }
+.ea-note { border-inline-start: 4px solid var(--oi-gold); background: var(--oi-sand); padding: .9rem 1.1rem; border-radius: 0 .75rem .75rem 0; color: var(--oi-ink2); line-height: 1.65; }
+.ea-note + .ea-note { margin-top: .75rem; }
+.oi-section:not(.oi-section--paper) .ea-note { background: var(--oi-paper); }
+.ea-more { display: inline-block; margin-top: 1.25rem; font-weight: 800; color: var(--oi-gold-d); text-decoration: underline; text-underline-offset: 3px; }
+.ea-list { list-style: disc; padding-inline-start: 1.25rem; color: var(--oi-ink2); line-height: 1.8; font-size: 1.05rem; }
+
+/* Illustration card */
+.ea-mock { padding: 1.1rem; max-width: 30rem; width: 100%; margin: 0 auto; }
+.ea-hero-mock { box-shadow: 0 30px 80px rgba(5, 10, 25, .45); color: var(--oi-ink); }
+.ea-bubble { background: var(--oi-paper); border: 1px solid var(--oi-line); border-radius: .9rem; padding: .8rem .9rem; }
+.ea-who { font-size: .75rem; font-weight: 800; color: var(--oi-muted); }
+.ea-line { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px dashed var(--oi-line); font-size: .92rem; }
+.ea-line span:first-child { color: var(--oi-muted); }
+.ea-line span:last-child { font-weight: 700; text-align: end; }
+.ea-line--next span:last-child { font-weight: 600; color: var(--oi-muted); }
+.ea-result { display: flex; align-items: center; gap: .5rem; margin-top: .8rem; border-radius: .75rem; padding: .65rem .8rem; font-weight: 800; font-size: .9rem; background: var(--oi-ask-bg); color: var(--oi-ask); }
+.ea-cap { text-align: center; font-size: .78rem; color: var(--oi-muted); margin-top: .6rem; }
+
+/* The short, quotable answer under a question heading (AEO) */
+.ea-answer { font-size: 1.125rem; line-height: 1.8; color: var(--oi-ink2); max-width: 46rem; }

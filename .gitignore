@@ -7,3 +7,6 @@ skills-lock.json
 
 # Voice-demo toolchain deps (build output js/voice-demo.js IS committed)
 tools/voice-demo/node_modules/
+
+# Local-only widget preview page (never ships)
+voice-demo-preview.html

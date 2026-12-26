@@ -243,6 +243,32 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- Coming-soon agents + early access, EN only for now, 2026-12-21 -->
+  <url>
+    <loc>https://www.seenn.ai/ai-parts-lookup.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seenn.ai/ai-parts-lookup.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/ai-parts-lookup.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.seenn.ai/service-report-to-invoice.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seenn.ai/service-report-to-invoice.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/service-report-to-invoice.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.seenn.ai/early-access.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seenn.ai/early-access.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.seenn.ai/early-access.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- Developers & API (English only) -->
   <url>
     <loc>https://www.seenn.ai/developers.html</loc>
