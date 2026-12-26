@@ -96,8 +96,8 @@ More: [Noa, the AI order agent](https://www.seenn.ai/order-intake-agent.html)
 
 We also run a family forklift business, so we know this work from the inside.
 
-- **AI Parts Desk:** describe the part and the machine in plain words, and it finds the right part number in the manufacturer's catalog. Your team checks and confirms. More: [AI spare parts lookup](https://www.seenn.ai/ai-parts-lookup.html)
-- **AI Service-to-Invoice:** the technician reports the finished job by voice message or text, and the service report and the invoice are ready for your team to approve. More: [AI service report to invoice](https://www.seenn.ai/service-report-to-invoice.html)
+- **AI Parts Desk:** Finding a part in a catalog can take an expert 15 minutes. The AI does it in seconds to a few minutes, and your customer gets the price straight from your ERP. More: [AI spare parts lookup](https://www.seenn.ai/ai-parts-lookup.html)
+- **AI Service-to-Invoice:** No tablet, no paper form. The technician says what they did, and accounting gets a full report with every hour and part, ready to invoice. More: [AI service report to invoice](https://www.seenn.ai/service-report-to-invoice.html)
 
 To get started, [leave your details](https://www.seenn.ai/agents.html#join) and we'll contact you.
 
