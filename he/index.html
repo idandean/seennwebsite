@@ -310,61 +310,27 @@
 </button>
 <div class="absolute left-auto right-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" style="background-color: rgba(245, 240, 232, 0.98);">
 <div class="py-2">
-<a href="https://app.seenn.ai/auth/signup" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold">שירה - סוכנת גבייה בבינה מלאכותית</div>
-<div class="text-xs text-gray-600 mt-1">אוטומציה של גביית תשלומים</div>
-</a>
 <a href="/he/ai-collection-agent.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold">סוכן גבייה AI</div>
-<div class="text-xs text-gray-600 mt-1">טלפון, וואטסאפ ואימייל, עד שהחוב נסגר</div>
+<div class="font-semibold flex items-center gap-2">שירה · סוכנת גבייה AI</div>
+<div class="text-xs text-gray-600 mt-1">גובה חשבוניות שלא שולמו בטלפון, בוואטסאפ ובמייל</div>
 </a>
 <a href="/he/order-intake-agent.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold flex items-center gap-2">סוכן הזמנות AI · נועה <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#C9B555] text-black">חדש</span></div>
-<div class="text-xs text-gray-600 mt-1">הזמנות מטלפון, וואטסאפ ומייל ישר ל-ERP</div>
+<div class="font-semibold flex items-center gap-2">נועה · סוכנת הזמנות AI <span class="nav-badge nav-badge--new">חדש</span></div>
+<div class="text-xs text-gray-600 mt-1">הזמנות מהטלפון, מהוואטסאפ ומהמייל, ישר ל-ERP</div>
 </a>
-<a href="/he/integrations.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-semibold">אינטגרציות</div>
-<div class="text-xs text-gray-600 mt-1">פריוריטי, SAP, חשבשבת ועוד</div>
+<a href="/he/ai-parts-lookup.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-semibold flex items-center gap-2">סוכן חלפים AI <span class="nav-badge nav-badge--soon">בקרוב</span></div>
+<div class="text-xs text-gray-600 mt-1">מוצא את חלק החילוף הנכון בקטלוג היצרן</div>
+</a>
+<a href="/he/service-report-to-invoice.html" class="block px-4 py-3 text-sm text-gray-800 hover:bg-gray-100 transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-semibold flex items-center gap-2">סוכן דוחות שירות AI <span class="nav-badge nav-badge--soon">בקרוב</span></div>
+<div class="text-xs text-gray-600 mt-1">הטכנאי מדווח, החשבונית מוכנה</div>
 </a>
 </div>
 </div>
 </div>
 
-<!-- Channels. Same dropdown mechanics as Products above; each row opens
-     that channel's panel in the showcase. -->
-<div class="relative group">
-<button class="text-sm font-medium text-gray-800 hover:text-primary transition-colors flex items-center gap-1" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;">
-<span>ערוצים</span>
-<svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-</svg>
-</button>
-<div class="navchan-menu absolute left-auto right-0 mt-2 w-72 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" style="background-color: rgba(245, 240, 232, 0.98);">
-<div class="py-2">
-<a href="#channels" class="navchan" data-channel="phone">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
-<span>
-<span class="navchan__name">שיחת טלפון</span>
-<span class="navchan__desc">שיחות בקול טבעי לפי הכללים שלכם</span>
-</span>
-</a>
-<a href="#channels" class="navchan navchan--wa" data-channel="whatsapp">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
-<span>
-<span class="navchan__name">וואטסאפ</span>
-<span class="navchan__desc">קישורי תשלום, והיא עונה גם לתשובות</span>
-</span>
-</a>
-<a href="#channels" class="navchan" data-channel="email">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-mail"></use></svg>
-<span>
-<span class="navchan__name">אימייל</span>
-<span class="navchan__desc">מעקב מהמותג שלכם, מתועד במערכת</span>
-</span>
-</a>
-</div>
-</div>
-</div>
+<a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="/he/integrations.html">אינטגרציות</a>
 <a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="#pricing">תמחור</a>
 <a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="/he/blog/">בלוג</a>
 <a class="text-sm font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em;" href="/he/about.html">אודות</a>
@@ -393,34 +359,20 @@
 <div class="px-4 py-4 space-y-3">
 <div class="border-b border-gray-200 pb-3">
 <div class="font-semibold text-gray-800 mb-2" style="font-family: 'Montserrat', sans-serif;">מוצרים</div>
-<a href="https://app.seenn.ai/auth/signup" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium">שירה - סוכנת גבייה בבינה מלאכותית</div>
-</a>
 <a href="/he/ai-collection-agent.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium">סוכן גבייה AI</div>
+<div class="font-medium">שירה · סוכנת גבייה AI</div>
 </a>
 <a href="/he/order-intake-agent.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium">סוכן הזמנות AI · נועה <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#C9B555] text-black">חדש</span></div>
+<div class="font-medium">נועה · סוכנת הזמנות AI <span class="nav-badge nav-badge--new">חדש</span></div>
 </a>
-<a href="/he/integrations.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
-<div class="font-medium">אינטגרציות</div>
+<a href="/he/ai-parts-lookup.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-medium">סוכן חלפים AI <span class="nav-badge nav-badge--soon">בקרוב</span></div>
 </a>
-</div>
-<div class="border-b border-gray-200 pb-3">
-<div class="font-semibold text-gray-800 mb-2" style="font-family: 'Montserrat', sans-serif;">ערוצים</div>
-<a href="#channels" onclick="toggleMobileMenu()" class="navchan rounded-lg" data-channel="phone">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-phone"></use></svg>
-<span><span class="navchan__name">שיחת טלפון</span></span>
-</a>
-<a href="#channels" onclick="toggleMobileMenu()" class="navchan navchan--wa rounded-lg" data-channel="whatsapp">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-wa"></use></svg>
-<span><span class="navchan__name">וואטסאפ</span></span>
-</a>
-<a href="#channels" onclick="toggleMobileMenu()" class="navchan rounded-lg" data-channel="email">
-<svg class="navchan__icon" aria-hidden="true"><use href="#ic-mail"></use></svg>
-<span><span class="navchan__name">אימייל</span></span>
+<a href="/he/service-report-to-invoice.html" onclick="toggleMobileMenu()" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg transition-colors" style="font-family: 'Montserrat', sans-serif;">
+<div class="font-medium">סוכן דוחות שירות AI <span class="nav-badge nav-badge--soon">בקרוב</span></div>
 </a>
 </div>
+<a href="/he/integrations.html" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;">אינטגרציות</a>
 <a href="#pricing" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;">תמחור</a>
 <a href="/he/blog/" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;">בלוג</a>
 <a href="/he/about.html" class="block py-2 text-base font-medium text-gray-800 hover:text-primary transition-colors" style="font-family: 'Montserrat', sans-serif;">אודות</a>
@@ -1047,6 +999,36 @@
 </div>
 </section>
 
+<!-- What we're building next (2026-12-21). A small teaser, not a
+     product section: the homepage stays on collections, and early-access agents live on
+     /he/early-access.html. Styles .next-* in css/style.css. -->
+<section id="next" class="next-section" aria-labelledby="next-title">
+<div class="next-wrap">
+<span class="next-kicker">גישה מוקדמת</span>
+<h2 id="next-title" class="next-title">מה אנחנו בונים עכשיו</h2>
+<p class="next-lead">אנחנו מנהלים גם עסק משפחתי למלגזות. סוכנים חדשים נבנים קודם שם ונבדקים על עבודה אמיתית, לפני שאנחנו מציעים אותם לעסקים אחרים.</p>
+<div class="next-grid">
+<a class="next-card" href="/he/ai-parts-lookup.html">
+<span class="next-status">בקרוב</span>
+<h3 class="next-name">סוכן חלפים AI</h3>
+<p class="next-desc">מתארים את החלק ואת הכלי במילים פשוטות, והוא מוצא את המק"ט הנכון בקטלוג היצרן. מלאי, מחירים והצעת מחיר יגיעו בהמשך.</p>
+<span class="next-link">איך זה עובד ←</span>
+</a>
+<a class="next-card" href="/he/service-report-to-invoice.html">
+<span class="next-status">בקרוב</span>
+<h3 class="next-name">סוכן דוחות שירות AI</h3>
+<p class="next-desc">הטכנאי מדווח על העבודה בהודעה קולית או בטקסט, ודוח השירות והחשבונית מוכנים לאישור הצוות שלכם.</p>
+<span class="next-link">איך זה עובד ←</span>
+</a>
+<a class="next-card next-card--ask" href="/he/early-access.html#join">
+<h3 class="next-name">העבודה שלכם היא הבאה בתור?</h3>
+<p class="next-desc">ספרו לנו איזו עבודה ידנית גוזלת מהצוות הכי הרבה שעות. מי שמצטרף לגישה המוקדמת עוזר להחליט מה נבנה בהמשך.</p>
+<span class="next-link">הצטרפו לגישה המוקדמת ←</span>
+</a>
+</div>
+</div>
+</section>
+
 <!-- Pricing Section -->
 <section id="pricing" class="py-24" style="background-color: #F5F0E8;">
 <div class="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -1201,6 +1183,9 @@ Seenn מתייחס לאבטחת מידע ברצינות. כל נתוני הלק�
 <ul class="space-y-2">
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="https://app.seenn.ai/auth/signup">שירה - סוכנת גבייה AI</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/order-intake-agent.html">סוכן הזמנות AI</a></li>
+<li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/ai-parts-lookup.html">סוכן חלפים AI (בקרוב)</a></li>
+<li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/service-report-to-invoice.html">סוכן דוחות שירות AI (בקרוב)</a></li>
+<li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/early-access.html">גישה מוקדמת</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/ai-collection-agent.html">סוכן גבייה AI</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/voice-collection-agent.html">סוכן גבייה קולי</a></li>
 <li><a class="text-gray-700 hover:text-gray-900 transition-colors" href="/he/whatsapp-collection-agent.html">סוכן גבייה בוואטסאפ</a></li>
@@ -1271,6 +1256,19 @@ Seenn מתייחס לאבטחת מידע ברצינות. כל נתוני הלק�
 <div style="margin-bottom: 1rem;">
 <label style="display: block; margin-bottom: 0.5rem; color: #333; font-weight: 500; font-family: 'Montserrat', sans-serif;">חברה *</label>
 <input type="text" name="company" required style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 0.5rem; font-family: 'Montserrat', sans-serif; background-color: white;">
+</div>
+<!-- Which product the lead is about (2026-12-21). The option text is what the
+     lead email shows; data-key lets openDemoModal('parts') preselect it. -->
+<div style="margin-bottom: 1rem;">
+<label for="demoProduct" style="display: block; margin-bottom: 0.5rem; color: #333; font-weight: 500; font-family: 'Montserrat', sans-serif;">איזה מוצר מעניין אתכם?</label>
+<select id="demoProduct" name="product" style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 0.5rem; font-family: 'Montserrat', sans-serif; background-color: white;">
+<option value="">בחרו מוצר</option>
+<option data-key="collections">שירה · סוכנת גבייה AI</option>
+<option data-key="orders">נועה · סוכנת הזמנות AI</option>
+<option data-key="parts">סוכן חלפים AI (בקרוב)</option>
+<option data-key="service">סוכן דוחות שירות AI (בקרוב)</option>
+<option data-key="several">כמה מוצרים / עוד לא בטוחים</option>
+</select>
 </div>
 
 <div style="margin-bottom: 1rem;">

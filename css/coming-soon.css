@@ -33,6 +33,7 @@
 .ea-steps span { color: var(--oi-ink2); line-height: 1.6; }
 .ea-tag { display: inline-block; margin-inline-start: .4rem; font-size: .7rem; font-weight: 800; padding: .1rem .45rem; border-radius: 999px; background: var(--oi-sand2); color: var(--oi-muted); vertical-align: middle; }
 .ea-note { border-inline-start: 4px solid var(--oi-gold); background: var(--oi-sand); padding: .9rem 1.1rem; border-radius: 0 .75rem .75rem 0; color: var(--oi-ink2); line-height: 1.65; }
+[dir="rtl"] .ea-note { border-radius: .75rem 0 0 .75rem; }
 .ea-note + .ea-note { margin-top: .75rem; }
 .oi-section:not(.oi-section--paper) .ea-note { background: var(--oi-paper); }
 .ea-more { display: inline-block; margin-top: 1.25rem; font-weight: 800; color: var(--oi-gold-d); text-decoration: underline; text-underline-offset: 3px; }
